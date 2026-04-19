@@ -18,7 +18,7 @@ Node.js
 Readline (for CLI interaction)
 ▶️ How to Run the Game
 Clone the repository:
-git clone https://github.com/your-username/cli-trivia-game.git
+git clone 
 Navigate into the folder:
 cd cli-trivia-game
 Run the game:
